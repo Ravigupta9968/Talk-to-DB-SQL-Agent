@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-groq
+langchain_experimental
+psycopg2-binary
+sqlalchemy
+python-dotenv

@@ -1,0 +1,10 @@
+# Backend Ignored
+backend/venv/
+backend/__pycache__/
+backend/.env
+backend/sales_db.sqlite  # Database file bhi upload mat karna, naya ban jayega script se
+
+# Frontend Ignored
+frontend/node_modules/
+frontend/dist/
+frontend/.env
