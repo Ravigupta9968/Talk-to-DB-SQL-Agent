@@ -1,6 +1,6 @@
 # 📊 Talk-to-DB: Autonomous SQL Intelligence Agent
 
-**Video Demo:** 👉 [LinkedIn Post Link Optional]
+**Video Demo:** 👉 [https://www.linkedin.com/posts/ravi07gupta_dataengineering-sql-ai-activity-7401484035920867328-Dieq?utm_source=share&utm_medium=member_desktop&rcm=ACoAADOhl60BaS10lvebXhX-PE-fE1AagkMBrUI]
 
 ### 📌 Project Overview
 
